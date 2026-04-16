@@ -1,0 +1,58 @@
+body {
+  background-color: #f5f7fa;
+}
+
+/* Navbar */
+.navbar {
+  background: linear-gradient(90deg, #1e3c72, #2a5298);
+  color: white;
+}
+
+/* Cards */
+.card {
+  border: none;
+  border-radius: 15px;
+  transition: all 0.3s ease;
+  background: white;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0px 10px 25px rgba(0,0,0,0.1);
+}
+
+/* Image */
+.card img {
+  padding: 10px;
+}
+
+/* Title */
+.card h6 {
+  font-weight: 600;
+  min-height: 50px;
+}
+
+/* Buttons */
+.btn-primary {
+  background-color: #2a5298;
+  border: none;
+}
+
+.btn-info {
+  background-color: #17a2b8;
+  border: none;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+/* Details Section */
+#details {
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
